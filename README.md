@@ -5,9 +5,9 @@
 - [開始 H5 序章試玩](https://poyueh.github.io/heart-lamplighter-demo/play/)
 - [公開企劃規格書](https://poyueh.github.io/heart-lamplighter-demo/spec/)
 - [試玩說明](https://poyueh.github.io/heart-lamplighter-demo/guide.html)
-- [下載 preview.14](https://github.com/Poyueh/heart-lamplighter-demo/releases/tag/v0.1.0-preview.14)
+- [下載 preview.15](https://github.com/Poyueh/heart-lamplighter-demo/releases/tag/v0.1.0-preview.15)
 
-目前可試玩 2026 年 11 月 22 日的 0.1.0-preview.14，公開企劃規格書為修訂 16。首次載入需要下載遊戲素材，手機建議橫向遊玩。
+目前可試玩 2026 年 12 月 13 日的 0.1.0-preview.15，公開企劃規格書為修訂 16。首次載入需要下載遊戲素材，手機建議橫向遊玩。
 
 選「走進村莊」開始新的序章。沿小路往右，找到熄著的高路燈。靠近後，按一次 E、在手機往下滑或點「互動」，或按手把 A，就能替村裡留下第一束光。這次點燈不消耗燈油。燈亮了，去工坊旁找頭頂有對話記號的木匠，聽他說起遺失的舊橋圖紙。初次交談前，工坊暫不收製作費。
 
